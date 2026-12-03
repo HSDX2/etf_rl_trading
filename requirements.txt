@@ -1,0 +1,27 @@
+# ===== 数据层 =====
+akshare>=1.12.0          # A股/ETF 行情数据源（无需 Token）
+tushare>=1.4.10          # 备选数据源（需 Token）
+redis>=5.0.0             # 实时数据缓存
+python-dotenv>=1.0.0     # .env 配置加载
+requests>=2.31.0         # LLM 调用 / 消息推送
+
+# ===== 计算与算法层 =====
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0          # 组合优化器（均值-方差、风险平价等）
+optuna>=3.4.0          # 策略参数自动寻优（TPE 贝叶斯优化）
+
+# ===== 强化学习层（可选：仅训练/回测 RL 策略时需要） =====
+# 体积较大，可用 requirements-rl.txt 单独安装
+gymnasium>=0.29.0       # RL 环境标准接口
+stable-baselines3>=2.1.0  # PPO/A2C 算法实现
+torch>=2.0.0            # 深度学习后端
+
+# ===== API 服务层（api/server.py） =====
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.6.0
+
+# ===== 展示层 =====
+streamlit>=1.37.0       # 需支持 @st.fragment(run_every=...) 实现定时刷新
+plotly>=5.18.0          # 交互式 K 线图

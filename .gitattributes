@@ -1,0 +1,39 @@
+# 统一换行与文本识别（Windows / Linux / macOS 协作）
+* text=auto eol=lf
+
+# 源码与配置：一律按文本处理，diff 可读
+*.py    text diff=python
+*.md    text diff=markdown
+*.json  text
+*.yml   text
+*.yaml  text
+*.toml  text
+*.ini   text
+*.cfg   text
+*.dart  text
+*.kt    text
+*.java  text
+*.gradle text
+*.xml   text
+*.txt   text
+*.csv   text
+
+# Windows 脚本保留 CRLF
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# 二进制资源
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.webp  binary
+*.apk   binary
+*.aab   binary
+*.jar   binary
+*.zip   binary
+*.pt    binary
+*.pth   binary
+*.onnx  binary

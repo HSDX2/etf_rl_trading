@@ -1,0 +1,5 @@
+# 强化学习专用依赖（体积较大，按需安装）
+# 安装：pip install -r requirements-rl.txt
+gymnasium>=0.29.0
+stable-baselines3>=2.1.0
+torch>=2.0.0

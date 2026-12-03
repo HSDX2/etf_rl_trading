@@ -1,0 +1,77 @@
+# ===== 密钥与配置 =====
+.env
+*.env.local
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 数据缓存 =====
+data/cache/
+data/*.csv
+data/*.parquet
+data/*.json
+
+# ===== 日志 / 运行输出 =====
+*.log
+streamlit.err
+streamlit.out
+*.out
+*.err
+
+# ===== 一次性调试脚本 =====
+_test_*.py
+
+# ===== 构建产物 =====
+build/
+dist/
+*.egg-info/
+
+# ===== 移动端（Flutter） =====
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins*
+mobile/.packages
+
+# ===== 模型产物 =====
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.zip
+
+# ===== 构建产物 / 发布包 =====
+release/
+mobile/build/
+mobile/*.apk
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+
+# ===== Gradle / Android 构建缓存（本地，不入库）=====
+mobile/android/.gradle/
+mobile/android/app/.cxx/
+mobile/android/.cxx/
+*.apk
+*.aab
+# ===== 移动端构建 / 终端输出日志（本地，不入库）=====
+mobile/*_out.txt
+mobile/*_output.txt
+mobile/*_log.txt
+mobile/*_stdout.txt
+mobile/*_stderr.txt
+mobile/*_result*.txt
+# ===== 已拆分为独立仓库（HSDX2/etf_quant_mobile）=====
+mobile/
+
+# ===== 运行时数据（含个人交易痕迹，不入库）=====
+data/trade_log.jsonl
+data/*.jsonl

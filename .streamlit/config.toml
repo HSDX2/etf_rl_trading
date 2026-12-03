@@ -1,0 +1,10 @@
+[server]
+headless = true
+
+[theme]
+# 简约主题：纯白画布 + 墨黑文字 + 单点强调蓝
+primaryColor = "#2563eb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#fafafa"
+textColor = "#18181b"
+font = "sans serif"
